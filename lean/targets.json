@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-225643-EB1E-VertexCriticalGraphsWithRobustChromaticNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "cf2d22cdb2b96d5de117dd54d672a390cebffc2064cf8099eb092dea2f2b2779",
+      "source": {
+        "revision": "08e653c557d542a949e6d7278ae883153347be7a",
+        "path": "README.md",
+        "sha256": "dda640957b548e1edd64ba675e1009c248033b50656b57ccfad35241e4c36286",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 113, opening paragraph, the question immediately after Dirac’s conjecture about deleting a prescribed number of edges.",
+        "prior_credit": "Gabriel A. Dirac posed the one-edge conjecture. Ema Skottova and Raphael Steiner established existence for every chromatic number at least five and every positive edge-deletion budget.\n\n加布里埃尔·狄拉克提出了删去一条边的猜想。艾玛·斯科托娃与拉斐尔·施泰纳证明，色数至少为五时，任意正整数删边上限下均存在所求图。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For every such pair $k,r$, does there exist a graph $G$ with $\\chi(G)=k$ such that $\\chi(G-v)<k$ for every vertex $v$, and $\\chi(G-A)=k$ for every set $A\\subseteq E(G)$ with $|A|\\le r$?",
+          "title": "Erdős’s question on vertex-critical graphs and bounded edge deletion",
+          "value": "The target states that each admissible chromatic number and edge-deletion budget has a finite witness. It makes the effect of deleting vertices and the effect of deleting edge sets explicit."
+        },
+        "zh": {
+          "statement": "对每一对满足条件的 $k,r$，是否都存在一个图 $G$，其色数为 $\\chi(G)=k$，使得对每个顶点 $v$ 都有 $\\chi(G-v)<k$，且对每个满足 $|A|\\le r$ 的边集 $A\\subseteq E(G)$ 都有 $\\chi(G-A)=k$？",
+          "title": "埃尔德什关于顶点临界图删边后保持色数的问题",
+          "value": "该命题要求每一对满足条件的色数和删边上限都有一个有限图作为见证，并分别写明删除顶点和删除边集对色数的影响。"
+        }
+      }
+    }
+  }
 }
